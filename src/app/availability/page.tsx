@@ -13,19 +13,19 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Availability & Monthly Rates | Summit House Napa",
   description:
-    "Check availability and seasonal rates for Summit House Napa. Monthly stays from $12,000–$18,000. Peak season April–November, off-peak December–March. Book direct.",
+    "Check availability and seasonal rates for Summit House Napa. Monthly stays from $8,000 in low season (December–March) and from $12,000 in peak season (April–November). Book direct.",
   alternates: { canonical: "/availability" },
   openGraph: {
     title: "Availability & Monthly Rates | Summit House Napa",
     description:
-      "Check availability and seasonal rates for Summit House Napa. Monthly stays from $12,000–$18,000. Book direct for the best experience.",
+      "Check availability and seasonal rates for Summit House Napa. Monthly stays from $8,000. Book direct for the best experience.",
     images: [{ url: "/images/twilight-great-room-full.jpg", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Availability & Monthly Rates | Summit House Napa",
     description:
-      "Monthly stays from $12,000–$18,000. Peak season April–November, off-peak December–March.",
+      "Monthly stays from $8,000 in low season (December–March) and from $12,000 in peak season (April–November).",
     images: ["/images/twilight-great-room-full.jpg"],
   },
 };
@@ -132,8 +132,8 @@ export default async function AvailabilityPage() {
           </div>
           <FadeIn delay={0.4}>
             <p className="mt-8 font-sans text-sm text-text-muted text-center">
-              All rates are per calendar month. Pricing varies within each range
-              based on specific dates and length of stay.
+              All rates are per calendar month, plus utilities and a cleaning
+              fee. Pricing varies by specific dates and length of stay.
             </p>
           </FadeIn>
         </div>

@@ -179,7 +179,7 @@ export default async function PropertyPage() {
               Outside, a wraparound front deck delivers panoramic Napa Valley
               views, and a zen garden with a mosaic dining table connects the
               residence to the forest. The property holds a 4.88 guest rating
-              and accepts 31-night minimum stays starting at $12,000.
+              and accepts 31-night minimum stays starting at $8,000 a month.
             </p>
           </FadeIn>
         </div>

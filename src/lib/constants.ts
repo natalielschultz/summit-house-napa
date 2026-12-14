@@ -46,18 +46,17 @@ export const PRICING = {
     {
       name: "Peak Season",
       months: "April–Nov",
-      range: "$14,000–$18,000",
+      range: "From $12,000",
       description: "Summer through harvest. The most sought-after months in Napa Valley.",
     },
     {
       name: "Off-Peak",
       months: "Dec–March",
-      range: "$12,000–$14,000",
+      range: "From $8,000",
       description: "Quieter months on the mountain. Ideal for remote work, creative retreats, and winter wellness.",
     },
   ],
   includes: [
-    "All utilities (water, electric, gas, trash)",
     "Starlink high-speed internet",
     "Hot tub, sauna & outdoor shower access",
     "Basic toiletries and cleaning supplies",
