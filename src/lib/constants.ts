@@ -44,13 +44,13 @@ export const PROPERTY = {
 export const PRICING = {
   seasons: [
     {
-      name: "Peak Season",
+      name: "High Season",
       months: "April–Nov",
       range: "From $12,000",
       description: "Summer through harvest. The most sought-after months in Napa Valley.",
     },
     {
-      name: "Off-Peak",
+      name: "Low Season",
       months: "Dec–March",
       range: "From $8,000",
       description: "Quieter months on the mountain. Ideal for remote work, creative retreats, and winter wellness.",

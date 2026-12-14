@@ -53,7 +53,7 @@ const steps = [
 
 function getCurrentSeasonName(): string {
   const month = new Date().getMonth();
-  return month >= 3 && month <= 10 ? "Peak Season" : "Off-Peak";
+  return month >= 3 && month <= 10 ? "High Season" : "Low Season";
 }
 
 export default async function AvailabilityPage() {
