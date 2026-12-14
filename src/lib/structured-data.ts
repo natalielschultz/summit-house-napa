@@ -279,7 +279,7 @@ export function getFAQSchema() {
         name: "How far in advance should I book?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Peak season fills months ahead. Contact early for best dates.",
+          text: "High season fills months ahead. Contact early for best dates.",
         },
       },
       {
@@ -287,7 +287,7 @@ export function getFAQSchema() {
         name: "What's the best time to visit Summit House Napa?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Peak season (April–November) offers warm weather and harvest energy. Off-peak (December–March) brings quiet, misty mornings and lush green landscapes. Both are exceptional.",
+          text: "High season (April–November) offers warm weather and harvest energy. Low season (December–March) brings quiet, misty mornings and lush green landscapes. Both are exceptional.",
         },
       },
       {
@@ -303,7 +303,7 @@ export function getFAQSchema() {
         name: "What makes this different from other Napa Valley rentals?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates on the valley floor, often priced at $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in peak season (April–November), plus utilities and a cleaning fee. The setting is also different — two private acres of ancient redwoods at approximately 1,800 feet with panoramic Napa Valley views, rather than a vineyard patio on the valley floor.",
+          text: "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates on the valley floor, often priced at $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus utilities and a cleaning fee. The setting is also different — two private acres of ancient redwoods at approximately 1,800 feet with panoramic Napa Valley views, rather than a vineyard patio on the valley floor.",
         },
       },
     ],
@@ -558,7 +558,7 @@ export function getMonthlyRentalServiceSchema() {
       priceSpecification: [
         {
           "@type": "UnitPriceSpecification",
-          name: "Off-Peak (December–March)",
+          name: "Low Season (December–March)",
           price: "8000",
           priceCurrency: "USD",
           unitText: "31-night stay",
@@ -566,7 +566,7 @@ export function getMonthlyRentalServiceSchema() {
         },
         {
           "@type": "UnitPriceSpecification",
-          name: "Peak Season (April–November)",
+          name: "High Season (April–November)",
           price: "12000",
           priceCurrency: "USD",
           unitText: "31-night stay",

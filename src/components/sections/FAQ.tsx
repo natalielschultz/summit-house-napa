@@ -25,7 +25,7 @@ const faqData: FAQItem[] = [
   {
     question: "How does Summit House compare to valley floor rentals?",
     answer:
-      "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates that charge $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in peak season (April–November), plus utilities and a cleaning fee. For a guest taking a two-week Napa trip, that leaves the remaining two weeks available for rotating guests, a weekender group, or a seasonal residency. The setting is also different: two private acres of redwoods and panoramic views rather than a vineyard patio.",
+      "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates that charge $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus utilities and a cleaning fee. For a guest taking a two-week Napa trip, that leaves the remaining two weeks available for rotating guests, a weekender group, or a seasonal residency. The setting is also different: two private acres of redwoods and panoramic views rather than a vineyard patio.",
   },
   {
     question: "What is included in the monthly rate?",

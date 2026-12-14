@@ -111,7 +111,7 @@ export default async function Home() {
         </p>
         <p>
           Monthly residencies at Summit House start at $8,000 per month in
-          the low season (December through March). Peak season rates
+          the low season (December through March). High season rates
           (April through November) start at $12,000 per month, with the
           highest rates during Napa Valley harvest season (September
           through October). Rates include Starlink satellite

@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Availability & Monthly Rates | Summit House Napa",
   description:
-    "Check availability and seasonal rates for Summit House Napa. Monthly stays from $8,000 in low season (December–March) and from $12,000 in peak season (April–November). Book direct.",
+    "Check availability and seasonal rates for Summit House Napa. Monthly stays from $8,000 in low season (December–March) and from $12,000 in high season (April–November). Book direct.",
   alternates: { canonical: "/availability" },
   openGraph: {
     title: "Availability & Monthly Rates | Summit House Napa",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Availability & Monthly Rates | Summit House Napa",
     description:
-      "Monthly stays from $8,000 in low season (December–March) and from $12,000 in peak season (April–November).",
+      "Monthly stays from $8,000 in low season (December–March) and from $12,000 in high season (April–November).",
     images: ["/images/twilight-great-room-full.jpg"],
   },
 };
