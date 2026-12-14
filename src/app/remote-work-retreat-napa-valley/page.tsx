@@ -191,7 +191,6 @@ export default function RemoteWorkRetreatPage() {
                     "4-car parking",
                     "Private 2-acre property — no shared spaces",
                     "Weekly cleaning service available",
-                    "All utilities included",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <span className="text-brass mt-1.5 text-xs">&#9679;</span>

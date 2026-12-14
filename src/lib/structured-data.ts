@@ -215,7 +215,7 @@ export function getFAQSchema() {
         name: "What's included in the monthly rate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utilities, WiFi (Starlink), hot tub, sauna, and everything on the property. Guests bring groceries.",
+          text: "WiFi (Starlink), hot tub, sauna, and everything on the property. Utilities and a cleaning fee are billed separately. Guests bring groceries.",
         },
       },
       {
@@ -279,7 +279,7 @@ export function getFAQSchema() {
         name: "How far in advance should I book?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Peak season fills months ahead. Contact early for best dates.",
+          text: "High season fills months ahead. Contact early for best dates.",
         },
       },
       {
@@ -287,7 +287,7 @@ export function getFAQSchema() {
         name: "What's the best time to visit Summit House Napa?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Peak season (April–November) offers warm weather and harvest energy. Off-peak (December–March) brings quiet, misty mornings and lush green landscapes. Both are exceptional.",
+          text: "High season (April–November) offers warm weather and harvest energy. Low season (December–March) brings quiet, misty mornings and lush green landscapes. Both are exceptional.",
         },
       },
       {
@@ -303,7 +303,7 @@ export function getFAQSchema() {
         name: "What makes this different from other Napa Valley rentals?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates on the valley floor, often priced at $30,000 to $50,000 per month during peak season. Summit House starts at $12,000 per 31-night stay and reaches $18,000 at peak harvest (September–October). The setting is also different — two private acres of ancient redwoods at approximately 1,800 feet with panoramic Napa Valley views, rather than a vineyard patio on the valley floor.",
+          text: "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates on the valley floor, often priced at $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus utilities and a cleaning fee. The setting is also different — two private acres of ancient redwoods at approximately 1,800 feet with panoramic Napa Valley views, rather than a vineyard patio on the valley floor.",
         },
       },
     ],
@@ -441,7 +441,7 @@ export function getPropertyFaqSchema() {
         name: "What amenities are included at Summit House?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Hot tub, infrared sauna, outdoor shower, meditation trail through ancient redwoods, fully equipped kitchen, washer/dryer, EV charger, Starlink satellite internet, and dedicated workspaces. Utilities and WiFi are included in the monthly rate.",
+          text: "Hot tub, infrared sauna, outdoor shower, meditation trail through ancient redwoods, fully equipped kitchen, washer/dryer, EV charger, Starlink satellite internet, and dedicated workspaces. WiFi is included in the monthly rate; utilities and a cleaning fee are billed separately.",
         },
       },
       {
@@ -537,7 +537,7 @@ export function getMonthlyRentalServiceSchema() {
     name: "Summit House Napa — Monthly Residency",
     serviceType: "Long-term vacation rental",
     description:
-      "31-night-minimum monthly residencies at Summit House, a private 1969 A-frame retreat at the summit of Mount Veeder, Napa Valley. Includes utilities, Starlink internet, and full access to wellness amenities (hot tub, infrared sauna, outdoor shower, meditation trail).",
+      "31-night-minimum monthly residencies at Summit House, a private 1969 A-frame retreat at the summit of Mount Veeder, Napa Valley. Includes Starlink internet and full access to wellness amenities (hot tub, infrared sauna, outdoor shower, meditation trail). Utilities and a cleaning fee are billed separately.",
     provider: { "@id": ORG_ID },
     url: "https://www.summithousenapa.com/availability",
     category: "Vacation Rental",
@@ -554,26 +554,23 @@ export function getMonthlyRentalServiceSchema() {
     offers: {
       "@type": "AggregateOffer",
       priceCurrency: "USD",
-      lowPrice: "12000",
-      highPrice: "18000",
+      lowPrice: "8000",
       priceSpecification: [
         {
           "@type": "UnitPriceSpecification",
-          name: "Off-Peak (December–March)",
+          name: "Low Season (December–March)",
+          price: "8000",
+          priceCurrency: "USD",
+          unitText: "31-night stay",
+          minPrice: "8000",
+        },
+        {
+          "@type": "UnitPriceSpecification",
+          name: "High Season (April–November)",
           price: "12000",
           priceCurrency: "USD",
           unitText: "31-night stay",
           minPrice: "12000",
-          maxPrice: "14000",
-        },
-        {
-          "@type": "UnitPriceSpecification",
-          name: "Peak Season (April–November)",
-          price: "14000",
-          priceCurrency: "USD",
-          unitText: "31-night stay",
-          minPrice: "14000",
-          maxPrice: "18000",
         },
       ],
       eligibleDuration: {

@@ -110,12 +110,13 @@ export default async function Home() {
           with confirmed guests only.
         </p>
         <p>
-          Monthly residencies at Summit House start at $12,000 per 31-night
-          stay and range up to $18,000 during Napa Valley harvest season
-          (September through October, the peak of peak season). Off-peak
-          rates (December through March) range from $12,000 to $14,000 per
-          31-night stay. Rates include utilities, Starlink satellite
-          internet, and use of every amenity on the property.
+          Monthly residencies at Summit House start at $8,000 per month in
+          the low season (December through March). High season rates
+          (April through November) start at $12,000 per month, with the
+          highest rates during Napa Valley harvest season (September
+          through October). Rates include Starlink satellite
+          internet and use of every amenity on the property; utilities and
+          a cleaning fee are billed separately.
         </p>
         <p>
           The 31-night minimum is intentional and structural. Under
@@ -134,8 +135,8 @@ export default async function Home() {
           Compared with valley floor rentals that often charge $30,000 to
           $50,000 per month, Summit House is positioned for guests who want
           the flexibility of a full-month contract at a lower monthly rate.
-          A typical use case is a family taking a two-week Napa trip at
-          what amounts to under $400 per night, with the remaining two
+          A typical use case is a family taking a two-week Napa trip,
+          with the remaining two
           weeks available for extended stays or additional guests. Other
           guests use the month as a rotating weekender for a family or
           friend group over the course of a month or two, seasonally.
@@ -287,7 +288,7 @@ export default async function Home() {
                 Monthly Residency
               </h2>
               <p className="font-sans text-base md:text-lg text-text-muted leading-relaxed max-w-xl">
-                Extended stays on Mount Veeder — priced by season. Utilities, WiFi, and all amenities included.
+                Extended stays on Mount Veeder — priced by season, from $8,000 a month. WiFi and all amenities included.
               </p>
               <Button variant="primary" href="/availability#inquiry">
                 Inquire Now

@@ -25,12 +25,12 @@ const faqData: FAQItem[] = [
   {
     question: "How does Summit House compare to valley floor rentals?",
     answer:
-      "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates that charge $30,000 to $50,000 per month during peak season. Summit House starts at $12,000 per 31-night stay and reaches $18,000 at peak harvest (September–October). For a guest taking a two-week Napa trip, that's under $400 per night — with the remaining two weeks available for rotating guests, a weekender group, or a seasonal residency. The setting is also different: two private acres of redwoods and panoramic views rather than a vineyard patio.",
+      "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates that charge $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus utilities and a cleaning fee. For a guest taking a two-week Napa trip, that leaves the remaining two weeks available for rotating guests, a weekender group, or a seasonal residency. The setting is also different: two private acres of redwoods and panoramic views rather than a vineyard patio.",
   },
   {
     question: "What is included in the monthly rate?",
     answer:
-      "Your rate covers all utilities — water, electric, gas, and trash. It also includes Starlink high-speed internet, full access to the hot tub, sauna, and outdoor shower, basic toiletries and cleaning supplies, and a welcome bottle of Napa wine with a handwritten note from your host.",
+      "Your rate includes Starlink high-speed internet, full access to the hot tub, sauna, and outdoor shower, basic toiletries and cleaning supplies, and a welcome bottle of Napa wine with a handwritten note from your host. Utilities and a cleaning fee are billed separately.",
   },
   {
     question: "What is the cancellation policy?",
@@ -40,7 +40,7 @@ const faqData: FAQItem[] = [
   {
     question: "Is cleaning included?",
     answer:
-      "A professional deep clean is included before your arrival and after your departure. For stays longer than one month, we offer optional mid-stay cleaning services at an additional cost. Basic cleaning supplies are provided for day-to-day upkeep.",
+      "A professional deep clean before your arrival and after your departure is covered by a cleaning fee, billed separately from the monthly rate. For stays longer than one month, we offer optional mid-stay cleaning services at an additional cost. Basic cleaning supplies are provided for day-to-day upkeep.",
   },
   {
     question: "What is the check-in process?",
