@@ -215,7 +215,7 @@ export function getFAQSchema() {
         name: "What's included in the monthly rate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "WiFi (Starlink), hot tub, sauna, and everything on the property. Utilities and a cleaning fee are billed separately. Guests bring groceries.",
+          text: "WiFi (Starlink), hot tub, sauna, and everything on the property. A one-time cleaning fee applies, and utilities are billed according to season and usage. Guests bring groceries.",
         },
       },
       {
@@ -303,7 +303,7 @@ export function getFAQSchema() {
         name: "What makes this different from other Napa Valley rentals?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates on the valley floor, often priced at $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus utilities and a cleaning fee. The setting is also different — two private acres of ancient redwoods at approximately 1,800 feet with panoramic Napa Valley views, rather than a vineyard patio on the valley floor.",
+          text: "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates on the valley floor, often priced at $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus a one-time cleaning fee, with utilities billed according to season and usage. The setting is also different — two private acres of ancient redwoods at approximately 1,800 feet with panoramic Napa Valley views, rather than a vineyard patio on the valley floor.",
         },
       },
     ],
@@ -441,7 +441,7 @@ export function getPropertyFaqSchema() {
         name: "What amenities are included at Summit House?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Hot tub, infrared sauna, outdoor shower, meditation trail through ancient redwoods, fully equipped kitchen, washer/dryer, EV charger, Starlink satellite internet, and dedicated workspaces. WiFi is included in the monthly rate; utilities and a cleaning fee are billed separately.",
+          text: "Hot tub, infrared sauna, outdoor shower, meditation trail through ancient redwoods, fully equipped kitchen, washer/dryer, EV charger, Starlink satellite internet, and dedicated workspaces. WiFi is included in the monthly rate; a one-time cleaning fee applies, and utilities are billed according to season and usage.",
         },
       },
       {
@@ -537,7 +537,7 @@ export function getMonthlyRentalServiceSchema() {
     name: "Summit House Napa — Monthly Residency",
     serviceType: "Long-term vacation rental",
     description:
-      "31-night-minimum monthly residencies at Summit House, a private 1969 A-frame retreat at the summit of Mount Veeder, Napa Valley. Includes Starlink internet and full access to wellness amenities (hot tub, infrared sauna, outdoor shower, meditation trail). Utilities and a cleaning fee are billed separately.",
+      "31-night-minimum monthly residencies at Summit House, a private 1969 A-frame retreat at the summit of Mount Veeder, Napa Valley. Includes Starlink internet and full access to wellness amenities (hot tub, infrared sauna, outdoor shower, meditation trail). A one-time cleaning fee applies, and utilities are billed according to season and usage.",
     provider: { "@id": ORG_ID },
     url: "https://www.summithousenapa.com/availability",
     category: "Vacation Rental",

@@ -132,8 +132,14 @@ export default async function AvailabilityPage() {
           </div>
           <FadeIn delay={0.4}>
             <p className="mt-8 font-sans text-sm text-text-muted text-center">
-              All rates are per calendar month, plus utilities and a cleaning
-              fee. Pricing varies by specific dates and length of stay.
+              All rates are per calendar month, plus a one-time cleaning fee.
+              Pricing varies by specific dates and length of stay.
+            </p>
+            <p className="mt-4 mx-auto max-w-2xl font-sans text-sm text-text-muted text-center leading-relaxed">
+              A note on utilities: they are billed according to season and
+              usage. Costs vary from month to month and are typically higher
+              in winter, when the house is heated. The terms for your stay are
+              set out in your lease agreement.
             </p>
           </FadeIn>
         </div>

@@ -115,8 +115,9 @@ export default async function Home() {
           (April through November) start at $12,000 per month, with the
           highest rates during Napa Valley harvest season (September
           through October). Rates include Starlink satellite
-          internet and use of every amenity on the property; utilities and
-          a cleaning fee are billed separately.
+          internet and use of every amenity on the property; a one-time cleaning
+          fee applies, and utilities are billed according to season and
+          usage.
         </p>
         <p>
           The 31-night minimum is intentional and structural. Under

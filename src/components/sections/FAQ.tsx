@@ -25,12 +25,17 @@ const faqData: FAQItem[] = [
   {
     question: "How does Summit House compare to valley floor rentals?",
     answer:
-      "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates that charge $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus utilities and a cleaning fee. For a guest taking a two-week Napa trip, that leaves the remaining two weeks available for rotating guests, a weekender group, or a seasonal residency. The setting is also different: two private acres of redwoods and panoramic views rather than a vineyard patio.",
+      "Most Napa Valley vacation rentals are vineyard-adjacent weekend estates that charge $30,000 to $50,000 per month during peak season. Summit House starts at $8,000 per month in the low season (December–March) and at $12,000 per month in high season (April–November), plus a one-time cleaning fee, with utilities billed according to season and usage. For a guest taking a two-week Napa trip, that leaves the remaining two weeks available for rotating guests, a weekender group, or a seasonal residency. The setting is also different: two private acres of redwoods and panoramic views rather than a vineyard patio.",
   },
   {
     question: "What is included in the monthly rate?",
     answer:
-      "Your rate includes Starlink high-speed internet, full access to the hot tub, sauna, and outdoor shower, basic toiletries and cleaning supplies, and a welcome bottle of Napa wine with a handwritten note from your host. Utilities and a cleaning fee are billed separately.",
+      "Your rate includes Starlink high-speed internet, full access to the hot tub, sauna, and outdoor shower, basic toiletries and cleaning supplies, and a welcome bottle of Napa wine with a handwritten note from your host. A one-time cleaning fee applies, and utilities are billed according to season and usage.",
+  },
+  {
+    question: "How are utilities handled?",
+    answer:
+      "Utilities are billed according to season and usage. Costs on the mountain vary from month to month and are typically higher in winter, when the house is heated. The utility terms for your stay are set out in your lease agreement, so you know what to expect before you arrive.",
   },
   {
     question: "What is the cancellation policy?",
