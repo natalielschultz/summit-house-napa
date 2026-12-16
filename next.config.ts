@@ -12,6 +12,13 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  // Telegraph House (San Francisco) is its own project, shown at /city.
+  async rewrites() {
+    return [
+      { source: "/city", destination: "https://telegraph-house.vercel.app/city" },
+      { source: "/city/:path*", destination: "https://telegraph-house.vercel.app/city/:path*" },
+    ];
+  },
 };
 
 export default nextConfig;
